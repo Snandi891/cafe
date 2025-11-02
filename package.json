@@ -8,9 +8,13 @@
     "start": "next start"
   },
   "dependencies": {
+    "bezier-easing": "^2.1.0",
+    "framer-motion": "^12.23.12",
+    "next": "15.5.2",
+    "prop-types": "^15.8.1",
     "react": "19.1.0",
     "react-dom": "19.1.0",
-    "next": "15.5.2"
+    "react-transition-group": "^4.4.5"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
